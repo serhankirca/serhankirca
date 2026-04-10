@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi, I'm Serhan Kırca 👋
 
-<!--
-**serhankirca/serhankirca** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a detail-oriented Cybersecurity Analyst specializing in Security Operations Center (SOC) environments, Incident Response, and Threat Hunting. Moving beyond traditional analysis, I actively develop custom security tools using C# and PowerShell (e.g., SOC-Monitor) to automate log analysis and improve defensive postures.
 
-Here are some ideas to get you started:
+Core Competencies:
+SIEM & Log Management:Splunk, Microsoft Sentinel, Wireshark.
+Security Operations:Incident Triage, Phishing Analysis, EDR monitoring.
+Development & Automation:PowerShell scripting, C# application development for Blue Teams.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projects:
+TRS4R3N-SOC-Monitor:Automated log analysis and threat detection tool.
+TRS4R3N-EventViewer:Specialized Windows Event Log analyzer.
+
+Connect with me:
+LinkedIn:https://www.linkedin.com/in/serhankirca
+Medium:https://medium.com/@serhankirca
+YouTube:https://www.youtube.com/@SerhanKırca,@BlueskyCybersecurity
+Instagram:https://www.instagram.com/bluesky_cybersecurity
