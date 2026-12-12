@@ -1,18 +1,19 @@
-Hi, I'm Serhan Kırca 👋
+Cybersecurity Researcher | Blue Team & Detection Engineering
 
-I am a detail-oriented Cybersecurity Analyst specializing in Security Operations Center (SOC) environments, Incident Response, and Threat Hunting. Moving beyond traditional analysis, I actively develop custom security tools using C# and PowerShell (e.g., SOC-Monitor) to automate log analysis and improve defensive postures.
+I design and develop custom defensive tools focused on Security Operations Center (SOC) monitoring, log analysis, and threat detection. My work emphasizes practical detection engineering using PowerShell and C#, with a focus on Windows telemetry (Sysmon, Security Event Logs), anomaly detection, and lightweight SOC prototypes.
 
-Core Competencies:
-SIEM & Log Management:Splunk, Microsoft Sentinel, Wireshark.
-Security Operations:Incident Triage, Phishing Analysis, EDR monitoring.
-Development & Automation:PowerShell scripting, C# application development for Blue Teams.
+**Research & Technical Focus**
+- Detection Engineering and SOC automation
+- Windows event log analysis and correlation
+- Memory forensics and behavioral detection
+- Custom Blue Team tooling (PowerShell, C#)
 
-Projects:
-TRS4R3N-SOC-Monitor:Automated log analysis and threat detection tool.
-TRS4R3N-EventViewer:Specialized Windows Event Log analyzer.
+**Selected Projects**
+- TRS4R3N-EventViewer — Real-time PowerShell-based SOC monitoring prototype (Sysmon + Security logs, anomaly detection)
+- TRS4R3N-SOC-Monitor — Automated log analysis and threat detection tool
+- TRS4R3N SpectreEye — Memory analysis tool using direct syscalls
 
-Connect with me:
-LinkedIn:https://www.linkedin.com/in/serhankirca
-Medium:https://medium.com/@serhankirca
-YouTube:https://www.youtube.com/@SerhanKırca,@BlueskyCybersecurity
-Instagram:https://www.instagram.com/bluesky_cybersecurity
+**Links**
+- LinkedIn: https://www.linkedin.com/in/serhankirca
+- Medium: https://medium.com/@serhankirca
+- YouTube: https://www.youtube.com/@SerhanKırca
